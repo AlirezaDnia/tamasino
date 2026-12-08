@@ -1,0 +1,320 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Tamasino 1.0.2\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "%1$s — version %2$s — by %3$s"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Active channels"
+msgstr ""
+
+msgid "Always next to the button"
+msgstr ""
+
+msgid "Animation of the first button"
+msgstr ""
+
+msgid "B"
+msgstr ""
+
+msgid "Bale"
+msgstr ""
+
+msgid "Bale ID without @ — e.g. davoodinia, or a full ble.ir link"
+msgstr ""
+
+msgid "Bottom — left"
+msgstr ""
+
+msgid "Bottom — right"
+msgstr ""
+
+msgid "Button position"
+msgstr ""
+
+msgid "Button shape"
+msgstr ""
+
+msgid "Button size"
+msgstr ""
+
+msgid "Channel name label"
+msgstr ""
+
+msgid "Channels"
+msgstr ""
+
+msgid "Circle"
+msgstr ""
+
+msgid "Click statistics"
+msgstr ""
+
+msgid "Click statistics have been reset."
+msgstr ""
+
+msgid "Contact channels"
+msgstr ""
+
+msgid "Design & display"
+msgstr ""
+
+msgid "Display name (default: %s)"
+msgstr ""
+
+msgid "Distance from the side edge (px)"
+msgstr ""
+
+msgid "Distance from the top/bottom edge (px)"
+msgstr ""
+
+msgid "E"
+msgstr ""
+
+msgid "Eitaa"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Enable working hours"
+msgstr ""
+
+msgid "End"
+msgstr ""
+
+msgid "Every visitor click on a channel button is counted here. Statistics are stored only in your own site database and are never sent anywhere."
+msgstr ""
+
+msgid "Exactly what your visitors see."
+msgstr ""
+
+msgid "Fill in the ID or number of each messenger to activate its button. Drag the handle of a card to change the display order."
+msgstr ""
+
+msgid "Floating contact & chat buttons — one click takes your visitor straight into a chat with you on their favourite messenger."
+msgstr ""
+
+msgid "Gap between buttons (px)"
+msgstr ""
+
+msgid "Greeting bubble & pre-filled message"
+msgstr ""
+
+msgid "Greeting delay (seconds)"
+msgstr ""
+
+msgid "Greeting text"
+msgstr ""
+
+msgid "Greeting title"
+msgstr ""
+
+msgid "Hello!"
+msgstr ""
+
+msgid "Hello, I am messaging from your website. I have a question."
+msgstr ""
+
+msgid "Hide on these pages (IDs, comma separated)"
+msgstr ""
+
+msgid "How can we help you? Reach us through any of these channels."
+msgstr ""
+
+msgid "I have a question about this product: %1$s %2$s"
+msgstr ""
+
+msgid "Inactive"
+msgstr ""
+
+msgid "Instagram"
+msgstr ""
+
+msgid "Label & visibility rules"
+msgstr ""
+
+msgid "Label text"
+msgstr ""
+
+msgid "Live preview"
+msgstr ""
+
+msgid "Messages & working hours"
+msgstr ""
+
+msgid "Mobile number for SMS — e.g. 09121234567"
+msgstr ""
+
+msgid "No animation"
+msgstr ""
+
+msgid "No channel is active yet, so no button is shown on your site. Enter the ID or number of at least one messenger in the Channels tab and save."
+msgstr ""
+
+msgid "No clicks have been recorded yet."
+msgstr ""
+
+msgid "No label"
+msgstr ""
+
+msgid "No restriction"
+msgstr ""
+
+msgid "Number with country code, no + or leading 0 — e.g. 989121234567"
+msgstr ""
+
+msgid "On WooCommerce product pages, add the product name and link to the pre-filled message"
+msgstr ""
+
+msgid "On hover only"
+msgstr ""
+
+msgid "Online support"
+msgstr ""
+
+msgid "Outside working hours"
+msgstr ""
+
+msgid "Outside working hours your message appears above the buttons; the buttons stay visible."
+msgstr ""
+
+msgid "Outside-hours message"
+msgstr ""
+
+msgid "Phone call"
+msgstr ""
+
+msgid "Phone number — e.g. 09121234567"
+msgstr ""
+
+msgid "Position & appearance"
+msgstr ""
+
+msgid "Pre-filled message (WhatsApp, SMS and email)"
+msgstr ""
+
+msgid "R"
+msgstr ""
+
+msgid "Reset all click statistics?"
+msgstr ""
+
+msgid "Reset click statistics"
+msgstr ""
+
+msgid "Rounded square"
+msgstr ""
+
+msgid "Rubika"
+msgstr ""
+
+msgid "S"
+msgstr ""
+
+msgid "SMS"
+msgstr ""
+
+msgid "Save settings"
+msgstr ""
+
+msgid "Settings from all tabs are saved together with this button."
+msgstr ""
+
+msgid "Show a greeting bubble next to the buttons"
+msgstr ""
+
+msgid "Show a label above the buttons"
+msgstr ""
+
+msgid "Show on desktop"
+msgstr ""
+
+msgid "Show on mobile"
+msgstr ""
+
+msgid "Soft bounce"
+msgstr ""
+
+msgid "Soft pulse"
+msgstr ""
+
+msgid "Soroush Plus"
+msgstr ""
+
+msgid "Start"
+msgstr ""
+
+msgid "Support email address"
+msgstr ""
+
+msgid "Tamasino"
+msgstr ""
+
+msgid "Tamasino – Floating Contact & Chat Buttons"
+msgstr ""
+
+msgid "Telegram"
+msgstr ""
+
+msgid "Top — left"
+msgstr ""
+
+msgid "Top — right"
+msgstr ""
+
+msgid "Total clicks"
+msgstr ""
+
+msgid "Total:"
+msgstr ""
+
+msgid "Username without @ — e.g. davoodinia, or a full eitaa.com link"
+msgstr ""
+
+msgid "Username without @ — e.g. davoodinia, or a full rubika.ir link"
+msgstr ""
+
+msgid "Username without @ — e.g. davoodinia, or a full splus.ir link"
+msgstr ""
+
+msgid "Username without @ — e.g. davoodinia, or a full t.me link"
+msgstr ""
+
+msgid "Username without @ — e.g. davoodinia_ai"
+msgstr ""
+
+msgid "Version %s"
+msgstr ""
+
+msgid "View site"
+msgstr ""
+
+msgid "Visibility on the site"
+msgstr ""
+
+msgid "We are outside working hours right now, but leave a message and we will reply as soon as possible."
+msgstr ""
+
+msgid "WhatsApp"
+msgstr ""
+
+msgid "Within working hours"
+msgstr ""
+
+msgid "Working hours"
+msgstr ""
+
+msgid "Working-hours status now"
+msgstr ""
+
+msgid "You do not have permission to do this."
+msgstr ""
+
+msgid "clicks"
+msgstr ""
+

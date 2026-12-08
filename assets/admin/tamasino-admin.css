@@ -1,0 +1,110 @@
+/* تماسینو — پنل مدیریت */
+.tamasino-admin { max-width: 1180px; }
+.tamasino-admin * { box-sizing: border-box; }
+
+.tamasino-hero {
+  display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+  background: linear-gradient(120deg, #0f766e, #0ea5a4 55%, #22c55e);
+  color: #fff; border-radius: 16px; padding: 22px 26px; margin: 18px 0 14px;
+  box-shadow: 0 10px 30px rgba(15,118,110,.28);
+}
+.tamasino-hero-info { display: flex; align-items: center; gap: 16px; }
+.tamasino-logo {
+  width: 58px; height: 58px; border-radius: 16px; flex: 0 0 58px;
+  background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 30px; font-weight: 800;
+}
+.tamasino-hero h1 { color: #fff; margin: 0 0 4px; font-size: 26px; }
+.tamasino-hero p { margin: 0; opacity: .92; font-size: 13.5px; }
+.tamasino-hero-meta { display: flex; align-items: center; gap: 10px; }
+.tamasino-badge { background: rgba(255,255,255,.2); border: 1px solid rgba(255,255,255,.4); padding: 5px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 600; }
+.tamasino-hero-link { color: #fff !important; text-decoration: none; font-weight: 600; font-size: 13px; background: rgba(0,0,0,.18); padding: 7px 14px; border-radius: 999px; }
+.tamasino-hero-link:hover { background: rgba(0,0,0,.3); }
+
+.tamasino-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 14px; }
+.tamasino-kpi { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; }
+.tamasino-kpi strong { font-size: 20px; color: #0f766e; }
+.tamasino-kpi span { color: #64748b; font-size: 12.5px; }
+
+.tamasino-alert { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; border-radius: 12px; padding: 12px 16px; margin-bottom: 14px; font-size: 13.5px; }
+
+.tamasino-tabs { display: flex; gap: 6px; background: #fff; border: 1px solid #e2e8f0; border-radius: 999px; padding: 5px; margin-bottom: 16px; width: fit-content; max-width: 100%; flex-wrap: wrap; }
+.tamasino-tab { border: none; background: transparent; padding: 9px 20px; border-radius: 999px; font-size: 13.5px; font-weight: 600; color: #475569; cursor: pointer; font-family: inherit; }
+.tamasino-tab:hover { color: #0f766e; }
+.tamasino-tab.is-active { background: #0f766e; color: #fff; box-shadow: 0 4px 12px rgba(15,118,110,.3); }
+
+.tamasino-layout { display: grid; grid-template-columns: 1fr 300px; gap: 16px; align-items: start; }
+@media (max-width: 960px) { .tamasino-layout { grid-template-columns: 1fr; } .tamasino-kpis { grid-template-columns: repeat(2, 1fr); } }
+
+.tamasino-panel-tab { display: none; }
+.tamasino-panel-tab.is-active { display: block; }
+
+.tamasino-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 20px 22px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(15,23,42,.04); }
+.tamasino-card-head h2 { margin: 0 0 4px; font-size: 16.5px; }
+.tamasino-card-head p { margin: 0 0 6px; color: #64748b; font-size: 13px; }
+.tamasino-card-head { margin-bottom: 14px; }
+
+.tamasino-channel-list { display: flex; flex-direction: column; gap: 10px; }
+.tamasino-channel {
+  display: flex; gap: 12px; align-items: flex-start;
+  border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 13px 14px;
+  background: #f8fafc; transition: border-color .15s, background .15s;
+}
+.tamasino-channel.is-on { background: #fff; border-color: #99f6e4; box-shadow: 0 2px 10px rgba(15,118,110,.07); }
+.tamasino-channel.ui-sortable-helper { box-shadow: 0 12px 30px rgba(15,23,42,.18); }
+.tamasino-drag { cursor: grab; color: #94a3b8; font-size: 16px; padding-top: 12px; user-select: none; }
+.tamasino-ch-icon { width: 46px; height: 46px; flex: 0 0 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: inset 0 -3px 8px rgba(0,0,0,.12), inset 0 2px 4px rgba(255,255,255,.25); }
+.tamasino-ch-icon .tamasino-letter { color: #fff; font-size: 20px; font-weight: 700; }
+.tamasino-ch-fields { flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.tamasino-ch-top { display: flex; justify-content: space-between; align-items: center; }
+.tamasino-ch-top strong { font-size: 14.5px; }
+.tamasino-ch-value, .tamasino-ch-label { width: 100%; border-radius: 9px !important; border-color: #cbd5e1 !important; padding: 6px 10px !important; }
+.tamasino-ch-hint { color: #94a3b8; font-size: 11.5px; }
+
+.tamasino-switch { position: relative; display: inline-block; width: 42px; height: 24px; flex: 0 0 42px; }
+.tamasino-switch input { opacity: 0; width: 0; height: 0; }
+.tamasino-switch span { position: absolute; inset: 0; background: #cbd5e1; border-radius: 999px; transition: .2s; cursor: pointer; }
+.tamasino-switch span:before { content: ""; position: absolute; width: 18px; height: 18px; border-radius: 50%; background: #fff; top: 3px; inset-inline-start: 3px; transition: .2s; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+.tamasino-switch input:checked + span { background: #0f766e; }
+.tamasino-switch input:checked + span:before { transform: translateX(-18px); }
+
+.tamasino-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+.tamasino-grid-1 { grid-template-columns: 1fr; }
+@media (max-width: 700px) { .tamasino-grid { grid-template-columns: 1fr; } }
+.tamasino-field { display: flex; flex-direction: column; gap: 6px; font-size: 13px; }
+.tamasino-field > span { color: #334155; font-weight: 600; }
+.tamasino-field input[type="text"], .tamasino-field input[type="number"], .tamasino-field input[type="time"], .tamasino-field select, .tamasino-field textarea {
+  border-radius: 9px !important; border-color: #cbd5e1 !important; padding: 6px 10px !important; width: 100%;
+}
+.tamasino-field input[type="range"] { width: 100%; accent-color: #0f766e; }
+.tamasino-check { display: flex; align-items: center; gap: 8px; font-size: 13.5px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px 12px; }
+
+.tamasino-side-col { position: sticky; top: 46px; }
+.tamasino-preview-card { padding-bottom: 14px; }
+.tamasino-preview {
+  position: relative; height: 300px; border-radius: 12px; overflow: hidden;
+  background: linear-gradient(180deg, #f1f5f9, #e2e8f0);
+  border: 1px dashed #cbd5e1;
+}
+.tamasino-preview:before { content: ""; position: absolute; top: 10px; inset-inline: 12px; height: 14px; border-radius: 6px; background: rgba(100,116,139,.15); }
+.tamasino-preview:after { content: ""; position: absolute; top: 36px; inset-inline: 12px; height: 90px; border-radius: 8px; background: rgba(100,116,139,.08); }
+.tamasino-preview-stack { position: absolute; display: flex; flex-direction: column; z-index: 2; }
+.tamasino-pv-btn { border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(0,0,0,.28), inset 0 -3px 8px rgba(0,0,0,.12), inset 0 2px 4px rgba(255,255,255,.25); }
+.tamasino-pv-btn .tamasino-letter { color: #fff; font-weight: 700; }
+.tamasino-pv-empty { color: #94a3b8; font-size: 12.5px; padding: 8px 10px; background: rgba(255,255,255,.8); border-radius: 8px; }
+
+.tamasino-save-box { background: #0f172a; color: #e2e8f0; border-radius: 16px; padding: 18px; text-align: center; }
+.tamasino-save-box .button-primary { width: 100%; padding: 8px 0 !important; font-size: 14.5px !important; border-radius: 10px !important; background: #0ea5a4 !important; border-color: #0ea5a4 !important; }
+.tamasino-save-box p { margin: 10px 0 0; font-size: 12px; color: #94a3b8; }
+
+.tamasino-stats { display: flex; flex-direction: column; gap: 10px; }
+.tamasino-stat-row { display: grid; grid-template-columns: 130px 1fr 50px; align-items: center; gap: 12px; }
+.tamasino-stat-name { display: flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 600; }
+.tamasino-stat-name i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.tamasino-stat-bar { background: #f1f5f9; border-radius: 999px; height: 12px; overflow: hidden; display: block; }
+.tamasino-stat-bar i { display: block; height: 100%; border-radius: 999px; }
+.tamasino-empty { color: #64748b; }
+.tamasino-stats-total { margin-top: 12px; color: #475569; }
+.tamasino-reset-form { margin-top: 4px; }
+.tamasino-footer { color: #94a3b8; margin-top: 18px; font-size: 12.5px; }
